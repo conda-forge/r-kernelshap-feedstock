@@ -3,7 +3,7 @@
 
 package:
   name: r-kernelshap
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 40bf27daf89d10771e2541853baa56377455141b5187186cf239878f268b359c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
